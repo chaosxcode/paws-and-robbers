@@ -24,6 +24,10 @@ Also live across Stake's platforms — **stake.com · stake.us · stake.eu · st
 
 It's a **social-casino** title — play is in Stake Cash / Gold Coins (`SC` / `GC`), no real-money wagering.
 
+## Gameplay
+
+![Paws & Robbers — the 5×4 heist board with Rocco the raccoon and the golden-hour skyline](assets/screenshot.png)
+
 ## Game facts
 
 | | |
