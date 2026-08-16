@@ -1,0 +1,110 @@
+{
+  "lineHeight": 193,
+  "glyphs": {
+    "0": {
+      "file": "0.png",
+      "w": 152,
+      "h": 178,
+      "yoffset": 15,
+      "advance": 162
+    },
+    "1": {
+      "file": "1.png",
+      "w": 100,
+      "h": 172,
+      "yoffset": 21,
+      "advance": 110
+    },
+    "2": {
+      "file": "2.png",
+      "w": 141,
+      "h": 176,
+      "yoffset": 17,
+      "advance": 151
+    },
+    "3": {
+      "file": "3.png",
+      "w": 140,
+      "h": 176,
+      "yoffset": 17,
+      "advance": 150
+    },
+    "4": {
+      "file": "4.png",
+      "w": 146,
+      "h": 172,
+      "yoffset": 21,
+      "advance": 156
+    },
+    "5": {
+      "file": "5.png",
+      "w": 144,
+      "h": 177,
+      "yoffset": 16,
+      "advance": 154
+    },
+    "6": {
+      "file": "6.png",
+      "w": 144,
+      "h": 179,
+      "yoffset": 14,
+      "advance": 154
+    },
+    "7": {
+      "file": "7.png",
+      "w": 140,
+      "h": 175,
+      "yoffset": 18,
+      "advance": 150
+    },
+    "8": {
+      "file": "8.png",
+      "w": 146,
+      "h": 179,
+      "yoffset": 14,
+      "advance": 156
+    },
+    "9": {
+      "file": "9.png",
+      "w": 145,
+      "h": 179,
+      "yoffset": 14,
+      "advance": 155
+    },
+    ".": {
+      "file": "period.png",
+      "w": 73,
+      "h": 84,
+      "yoffset": 109,
+      "advance": 83
+    },
+    ",": {
+      "file": "comma.png",
+      "w": 75,
+      "h": 108,
+      "yoffset": 85,
+      "advance": 85
+    },
+    "×": {
+      "file": "times.png",
+      "w": 151,
+      "h": 154,
+      "yoffset": 39,
+      "advance": 161
+    },
+    "+": {
+      "file": "plus.png",
+      "w": 153,
+      "h": 159,
+      "yoffset": 34,
+      "advance": 163
+    },
+    "$": {
+      "file": "dollar.png",
+      "w": 132,
+      "h": 193,
+      "yoffset": 0,
+      "advance": 142
+    }
+  }
+}

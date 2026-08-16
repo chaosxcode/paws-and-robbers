@@ -1,0 +1,25 @@
+{
+  "name": "paws-and-robbers",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "PAWS & ROBBERS — premium heist slot for Stake Engine (working id: heist)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "assets": "python3 tools/gen_placeholders.py && python3 tools/gen_audio_stubs.py"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@esotericsoftware/spine-pixi-v8": "4.2.119",
+    "gsap": "^3.12.5",
+    "pixi-filters": "^6.0.0",
+    "pixi.js": "^8.6.0"
+  }
+}

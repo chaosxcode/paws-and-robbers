@@ -1,0 +1,13 @@
+phoneS                 360x640       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":360,"ih":640}
+phoneM                 375x667       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":375,"ih":667}
+phoneL                 390x844       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":390,"ih":844}
+phoneXL                428x926       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":428,"ih":926}
+portrait               720x1280       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":720,"ih":1280}
+tabletPortrait         768x1024       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":768,"ih":1024}
+tabletLandscape        1024x768       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":1024,"ih":768}
+laptopA                1280x720       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":1280,"ih":720}
+laptopB                1366x768       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":1366,"ih":768}
+desktop                1920x1080       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":1920,"ih":1080}
+ultrawide              2560x1080       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":2560,"ih":1080}
+popout                 400x225       | write=ok | CONSOLE_ERRORS=0 | STATE {"loader":"none","canvas":true,"iw":400,"ih":225}
+=== DONE base ===
